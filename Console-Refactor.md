@@ -9,6 +9,9 @@
 - The ui-router 'resolve' function should only be used for service calls that must
 complete before a page is loaded. No business logic should be present here.
 
+## New Services Required
+Detailed [here](https://github.com/infinispan/infinispan-management-console/wiki/New-Services-Required).
+
 ## Dependencies
 - Many of our dependencies are severely out of date
 - We need to ensure that we stay on top of this as much as possible to avoid complications
