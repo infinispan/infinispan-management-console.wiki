@@ -18,6 +18,8 @@ if we transition to TypeScript then these will be defined via interfaces.
 - Can be injected into dmrService to retrieve username/password
 - Set launch type here
 
+---
+
 ### dmrService
 - Simply responsible for executing DMR requests via execute(request);
     - e.g. readResourceDescription();
@@ -48,11 +50,15 @@ writeAttribute: function(attribute, value, request);
 // etc
 ```
 
+---
+
 ### launchType
 - Simple service that sets/gets the launch type
     - Domain, Standalone
     - Set launch type during initial login
 - Can use this as the basis of which routes to disable
+
+---
 
 ## Services common to all launch types
 
@@ -95,6 +101,8 @@ createCacheFromTemplate: function(templateName, type, profile, container);
 // With the same args as getCache()
 ```
 
+---
+
 ### cacheConfigurationService
 Similar to the existing cache-creation-controller.service.js except this will also
 return a configuration object
@@ -113,6 +121,8 @@ createConfigurationTemplate: function(name, type, configuration, profile, contai
 updateConfigurationTemplate: function(name, type, configuration, profile, container);
 removeConfigurationTemplate: function(name, type, profile, container);
 ```
+
+---
 
 ### serverService
 
@@ -142,6 +152,7 @@ createServer: function(name, host, serverGroup, socketBindingGroup, portOffset, 
 startServer: function(name, host, blocking);
 ```
 
+---
 
 ### eventsService
 
@@ -161,7 +172,7 @@ fetchEvents: function(cacheContainer, host, server);
 fetchEventsAllClusters: function(); // Use containerService.getAllContainers
 ```
 
-
+---
 
 
 ## Domain Services
@@ -193,6 +204,8 @@ getContainer: function(name, profileName); // Return an instance of CacheContain
 rebalance: function(name);
 ```
 
+---
+
 ### endpointService
 
 #### Dependencies
@@ -212,6 +225,8 @@ var Endpoint = {
 getAllEndpoints: function(socketBindingGroup);
 getEndpoint: function(socketBindingGroup, name);
 ```
+
+---
 
 ### jgroupsService
 #### Dependencies
